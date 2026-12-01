@@ -1,23 +1,23 @@
 {
- "version": "1.0.76",
- "build": 85,
- "notes": "刘海里直接回答 Claude、Codex、Gemini 的提问（可自己填字）；Codex 运行命令直接放行；接入 Gemini；截图可截到刘海；修复卡顿和刘海「正在播放」",
- "url": "https://github.com/Dino12138/shiguangmao-releases/releases/download/v1.0.76/ShiGuangMao-1.0.76-Intel.dmg",
- "sha256": "b0df42c7877a3e41c38a6ca71fe9d4cf502cc95472b9448cfd2fc9446089eb55",
+ "version": "1.0.77",
+ "build": 86,
+ "notes": "降低 CPU 占用：检查 Codex 提问改为只读新增内容，不再长时间占满 CPU、让电脑发热",
+ "url": "https://github.com/Dino12138/shiguangmao-releases/releases/download/v1.0.77/ShiGuangMao-1.0.77-Intel.dmg",
+ "sha256": "2a6289a003d4b86bca6e5047cc4d561258a813d70c9bd277972cd69c33d43824",
  "mirrors": [
-  "https://gcore.jsdelivr.net/gh/Dino12138/shiguangmao-releases@d4acbe1beb5afb6c57fa8f4863bb71de2661470b/dist/ShiGuangMao-1.0.76-Intel.dmg",
-  "https://fastly.jsdelivr.net/gh/Dino12138/shiguangmao-releases@d4acbe1beb5afb6c57fa8f4863bb71de2661470b/dist/ShiGuangMao-1.0.76-Intel.dmg",
-  "https://cdn.jsdelivr.net/gh/Dino12138/shiguangmao-releases@d4acbe1beb5afb6c57fa8f4863bb71de2661470b/dist/ShiGuangMao-1.0.76-Intel.dmg"
+  "https://gcore.jsdelivr.net/gh/Dino12138/shiguangmao-releases@9abd4bf731cea256c375e0ab45ee6af47acf5976/dist/ShiGuangMao-1.0.77-Intel.dmg",
+  "https://fastly.jsdelivr.net/gh/Dino12138/shiguangmao-releases@9abd4bf731cea256c375e0ab45ee6af47acf5976/dist/ShiGuangMao-1.0.77-Intel.dmg",
+  "https://cdn.jsdelivr.net/gh/Dino12138/shiguangmao-releases@9abd4bf731cea256c375e0ab45ee6af47acf5976/dist/ShiGuangMao-1.0.77-Intel.dmg"
  ],
- "size": 16393544,
+ "size": 16409865,
  "arm64": {
-  "url": "https://github.com/Dino12138/shiguangmao-releases/releases/download/v1.0.76/ShiGuangMao-1.0.76.dmg",
-  "sha256": "3de44d4db504578ac597ec41ac17a7f938e063d60cc0365ac4b451977197bb14",
+  "url": "https://github.com/Dino12138/shiguangmao-releases/releases/download/v1.0.77/ShiGuangMao-1.0.77.dmg",
+  "sha256": "32a2cd6b303b14b69a4861fd474c43747d5e4416bd4ca9020cbc1616a10d2399",
   "mirrors": [
-   "https://gcore.jsdelivr.net/gh/Dino12138/shiguangmao-releases@d4acbe1beb5afb6c57fa8f4863bb71de2661470b/dist/ShiGuangMao-1.0.76.dmg",
-   "https://fastly.jsdelivr.net/gh/Dino12138/shiguangmao-releases@d4acbe1beb5afb6c57fa8f4863bb71de2661470b/dist/ShiGuangMao-1.0.76.dmg",
-   "https://cdn.jsdelivr.net/gh/Dino12138/shiguangmao-releases@d4acbe1beb5afb6c57fa8f4863bb71de2661470b/dist/ShiGuangMao-1.0.76.dmg"
+   "https://gcore.jsdelivr.net/gh/Dino12138/shiguangmao-releases@9abd4bf731cea256c375e0ab45ee6af47acf5976/dist/ShiGuangMao-1.0.77.dmg",
+   "https://fastly.jsdelivr.net/gh/Dino12138/shiguangmao-releases@9abd4bf731cea256c375e0ab45ee6af47acf5976/dist/ShiGuangMao-1.0.77.dmg",
+   "https://cdn.jsdelivr.net/gh/Dino12138/shiguangmao-releases@9abd4bf731cea256c375e0ab45ee6af47acf5976/dist/ShiGuangMao-1.0.77.dmg"
   ],
-  "size": 13995647
+  "size": 14000827
  }
 }
